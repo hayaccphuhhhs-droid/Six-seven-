@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://raw.githubusercontent.com/hayaccphuhhhs-droid/Sibili/refs/heads/main/BeoHub_v9_5_Nexus.lua"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/hayaccphuhhhs-droid/Brrrrr/refs/heads/main/BeoHub_v9_69_Nexus.txt"))()
